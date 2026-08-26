@@ -1,5 +1,7 @@
 # 🍽️ PanLoader
 
+#The project is suspended!
+
 > A Minecraft mod loader that natively supports both Forge and Fabric mods.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
