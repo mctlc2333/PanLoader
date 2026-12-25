@@ -1,5 +1,4 @@
 
-# The project is suspended!
 # 🍽️ PanLoader
 
 
